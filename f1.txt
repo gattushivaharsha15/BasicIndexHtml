@@ -1,0 +1,5 @@
+branch file added
+
+branch updated and added text
+
+branch b updated and added textThis line is from branch A
